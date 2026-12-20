@@ -1,0 +1,300 @@
+{
+  "seeds": [
+    42,
+    1,
+    7,
+    123
+  ],
+  "par_seed": {
+    "42": {
+      "regles_seules": {
+        "precision_evenement": 0.988,
+        "recall_evenement": 0.4388,
+        "f1_evenement": 0.6077,
+        "faux_positifs_total": 2,
+        "delai_detection_moyen_minutes": 2.92,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "ia_seule": {
+        "precision_evenement": 0.9366,
+        "recall_evenement": 0.8644,
+        "f1_evenement": 0.899,
+        "faux_positifs_total": 18,
+        "delai_detection_moyen_minutes": 0.69,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride_ancienne_fusion": {
+        "precision_evenement": 0.9316,
+        "recall_evenement": 0.6516,
+        "f1_evenement": 0.7668,
+        "faux_positifs_total": 13,
+        "delai_detection_moyen_minutes": 1.47,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride": {
+        "precision_evenement": 0.9553,
+        "recall_evenement": 0.9096,
+        "f1_evenement": 0.9319,
+        "faux_positifs_total": 14,
+        "delai_detection_moyen_minutes": 0.66,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      }
+    },
+    "1": {
+      "regles_seules": {
+        "precision_evenement": 0.9756,
+        "recall_evenement": 0.4313,
+        "f1_evenement": 0.5981,
+        "faux_positifs_total": 4,
+        "delai_detection_moyen_minutes": 2.69,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 0.9444
+        }
+      },
+      "ia_seule": {
+        "precision_evenement": 0.9313,
+        "recall_evenement": 0.8032,
+        "f1_evenement": 0.8625,
+        "faux_positifs_total": 15,
+        "delai_detection_moyen_minutes": 0.66,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride_ancienne_fusion": {
+        "precision_evenement": 0.9061,
+        "recall_evenement": 0.5984,
+        "f1_evenement": 0.7208,
+        "faux_positifs_total": 15,
+        "delai_detection_moyen_minutes": 1.69,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride": {
+        "precision_evenement": 0.9507,
+        "recall_evenement": 0.779,
+        "f1_evenement": 0.8563,
+        "faux_positifs_total": 9,
+        "delai_detection_moyen_minutes": 0.89,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      }
+    },
+    "7": {
+      "regles_seules": {
+        "precision_evenement": 0.962,
+        "recall_evenement": 0.38,
+        "f1_evenement": 0.5448,
+        "faux_positifs_total": 3,
+        "delai_detection_moyen_minutes": 2.86,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "ia_seule": {
+        "precision_evenement": 0.9317,
+        "recall_evenement": 0.8525,
+        "f1_evenement": 0.8903,
+        "faux_positifs_total": 18,
+        "delai_detection_moyen_minutes": 0.61,
+        "recall_par_scenario": {
+          "escalade_privileges": 0.9444,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride_ancienne_fusion": {
+        "precision_evenement": 0.8756,
+        "recall_evenement": 0.8625,
+        "f1_evenement": 0.869,
+        "faux_positifs_total": 29,
+        "delai_detection_moyen_minutes": 0.65,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride": {
+        "precision_evenement": 0.9622,
+        "recall_evenement": 0.8275,
+        "f1_evenement": 0.8898,
+        "faux_positifs_total": 12,
+        "delai_detection_moyen_minutes": 0.61,
+        "recall_par_scenario": {
+          "escalade_privileges": 0.9444,
+          "persistance_backdoor": 0.8889,
+          "reconnaissance_evasion": 1.0
+        }
+      }
+    },
+    "123": {
+      "regles_seules": {
+        "precision_evenement": 0.9333,
+        "recall_evenement": 0.4107,
+        "f1_evenement": 0.5704,
+        "faux_positifs_total": 5,
+        "delai_detection_moyen_minutes": 2.7,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "ia_seule": {
+        "precision_evenement": 0.9024,
+        "recall_evenement": 0.888,
+        "f1_evenement": 0.8952,
+        "faux_positifs_total": 24,
+        "delai_detection_moyen_minutes": 0.45,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride_ancienne_fusion": {
+        "precision_evenement": 0.903,
+        "recall_evenement": 0.6453,
+        "f1_evenement": 0.7527,
+        "faux_positifs_total": 14,
+        "delai_detection_moyen_minutes": 1.53,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      },
+      "hybride": {
+        "precision_evenement": 0.9322,
+        "recall_evenement": 0.88,
+        "f1_evenement": 0.9053,
+        "faux_positifs_total": 18,
+        "delai_detection_moyen_minutes": 0.5,
+        "recall_par_scenario": {
+          "escalade_privileges": 1.0,
+          "persistance_backdoor": 1.0,
+          "reconnaissance_evasion": 1.0
+        }
+      }
+    }
+  },
+  "moyenne_ecart_type": {
+    "regles_seules": {
+      "precision_evenement": {
+        "moyenne": 0.9647,
+        "ecart_type": 0.0203
+      },
+      "recall_evenement": {
+        "moyenne": 0.4152,
+        "ecart_type": 0.0228
+      },
+      "f1_evenement": {
+        "moyenne": 0.5802,
+        "ecart_type": 0.0246
+      },
+      "faux_positifs_total": {
+        "moyenne": 3.5,
+        "ecart_type": 1.118
+      },
+      "delai_detection_moyen_minutes": {
+        "moyenne": 2.7925,
+        "ecart_type": 0.0998
+      }
+    },
+    "ia_seule": {
+      "precision_evenement": {
+        "moyenne": 0.9255,
+        "ecart_type": 0.0135
+      },
+      "recall_evenement": {
+        "moyenne": 0.852,
+        "ecart_type": 0.0309
+      },
+      "f1_evenement": {
+        "moyenne": 0.8868,
+        "ecart_type": 0.0143
+      },
+      "faux_positifs_total": {
+        "moyenne": 18.75,
+        "ecart_type": 3.2692
+      },
+      "delai_detection_moyen_minutes": {
+        "moyenne": 0.6025,
+        "ecart_type": 0.0926
+      }
+    },
+    "hybride_ancienne_fusion": {
+      "precision_evenement": {
+        "moyenne": 0.9041,
+        "ecart_type": 0.0198
+      },
+      "recall_evenement": {
+        "moyenne": 0.6895,
+        "ecart_type": 0.102
+      },
+      "f1_evenement": {
+        "moyenne": 0.7773,
+        "ecart_type": 0.0555
+      },
+      "faux_positifs_total": {
+        "moyenne": 17.75,
+        "ecart_type": 6.5336
+      },
+      "delai_detection_moyen_minutes": {
+        "moyenne": 1.335,
+        "ecart_type": 0.4036
+      }
+    },
+    "hybride": {
+      "precision_evenement": {
+        "moyenne": 0.9501,
+        "ecart_type": 0.0111
+      },
+      "recall_evenement": {
+        "moyenne": 0.849,
+        "ecart_type": 0.05
+      },
+      "f1_evenement": {
+        "moyenne": 0.8958,
+        "ecart_type": 0.0273
+      },
+      "faux_positifs_total": {
+        "moyenne": 13.25,
+        "ecart_type": 3.2692
+      },
+      "delai_detection_moyen_minutes": {
+        "moyenne": 0.665,
+        "ecart_type": 0.1422
+      }
+    }
+  }
+}

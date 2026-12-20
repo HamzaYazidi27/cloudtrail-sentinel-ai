@@ -1,0 +1,81 @@
+{
+ "Records": [
+  {
+   "eventVersion": "1.08",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA969585898857",
+    "arn": "arn:aws:iam::123456789012:user/dev.ines",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIA0J475WS6T2CI7D7S",
+    "userName": "dev.ines"
+   },
+   "eventTime": "2026-02-02T14:05:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "ListUsers",
+   "awsRegion": "eu-west-3",
+   "sourceIPAddress": "203.0.113.77",
+   "userAgent": "aws-cli/2.15.0",
+   "requestParameters": {},
+   "responseElements": null,
+   "recipientAccountId": "123456789012",
+   "eventID": "5fb5956f-3309-3a94-86e4-99c3f316e9c1",
+   "readOnly": true,
+   "eventType": "AwsApiCall",
+   "managementEvent": true
+  },
+  {
+   "eventVersion": "1.08",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA969585898857",
+    "arn": "arn:aws:iam::123456789012:user/dev.ines",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIABY2DWCTQEYCH0C6R",
+    "userName": "dev.ines"
+   },
+   "eventTime": "2026-02-02T14:07:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "AttachUserPolicy",
+   "awsRegion": "eu-west-3",
+   "sourceIPAddress": "203.0.113.77",
+   "userAgent": "aws-cli/2.15.0",
+   "requestParameters": {
+    "userName": "dev.ines",
+    "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+   },
+   "responseElements": null,
+   "recipientAccountId": "123456789012",
+   "eventID": "0a66b1a0-6568-63e6-757c-d3cb0cb69291",
+   "readOnly": false,
+   "eventType": "AwsApiCall",
+   "managementEvent": true
+  },
+  {
+   "eventVersion": "1.08",
+   "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDA969585898857",
+    "arn": "arn:aws:iam::123456789012:user/dev.ines",
+    "accountId": "123456789012",
+    "accessKeyId": "AKIAUKDNNQ74C9I11P6I",
+    "userName": "dev.ines"
+   },
+   "eventTime": "2026-02-02T14:09:00Z",
+   "eventSource": "iam.amazonaws.com",
+   "eventName": "CreateAccessKey",
+   "awsRegion": "eu-west-3",
+   "sourceIPAddress": "203.0.113.77",
+   "userAgent": "aws-cli/2.15.0",
+   "requestParameters": {
+    "userName": "dev.ines"
+   },
+   "responseElements": null,
+   "recipientAccountId": "123456789012",
+   "eventID": "663ede09-bd74-646c-8c8b-fb763d80a541",
+   "readOnly": false,
+   "eventType": "AwsApiCall",
+   "managementEvent": true
+  }
+ ]
+}

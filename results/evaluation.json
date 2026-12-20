@@ -1,0 +1,253 @@
+{
+  "seed": 42,
+  "tailles": {
+    "train_evenements": 5216,
+    "validation_evenements": 1553,
+    "validation_evenements_suspects": 286,
+    "test_evenements": 2041,
+    "test_evenements_suspects": 376
+  },
+  "fusion": {
+    "methode": "stacking logistique appris sur validation (scores règles/IF/RF + règle critique + indices), seuil choisi sur prédictions out-of-fold groupées par instance, plancher critique 85",
+    "coefficients": {
+      "score_rules": 1.711,
+      "score_isolation_forest": 2.122,
+      "score_random_forest": 7.466,
+      "critical_rule": 1.012,
+      "new_ip": -1.464,
+      "denied_ratio_15m": 0.787,
+      "error_count_15m": 0.12,
+      "iam_write_count_15m": -0.888
+    }
+  },
+  "validation": {
+    "regles_seules": {
+      "seuil": 37.5,
+      "precision_evenement": 0.9492,
+      "recall_evenement": 0.3916,
+      "f1_evenement": 0.5545,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 0,
+        "auditor.readonly": 1,
+        "backup.service": 0,
+        "cicd-pipeline": 2,
+        "dev.martin": 1
+      },
+      "faux_positifs_total": 4,
+      "faux_positifs_par_identite_par_jour": 0.2,
+      "delai_detection_median_minutes": 3.59,
+      "delai_detection_median_evenements": 1.0,
+      "delai_detection_moyen_minutes": 3.16
+    },
+    "ia_seule": {
+      "seuil": 67.5,
+      "precision_evenement": 0.9266,
+      "recall_evenement": 0.8392,
+      "f1_evenement": 0.8807,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 7,
+        "auditor.readonly": 3,
+        "backup.service": 0,
+        "cicd-pipeline": 1,
+        "dev.martin": 1
+      },
+      "faux_positifs_total": 12,
+      "faux_positifs_par_identite_par_jour": 0.6,
+      "delai_detection_median_minutes": 0.0,
+      "delai_detection_median_evenements": 0.0,
+      "delai_detection_moyen_minutes": 0.65
+    },
+    "hybride": {
+      "seuil": 87.5,
+      "precision_evenement": 0.9504,
+      "recall_evenement": 0.8706,
+      "f1_evenement": 0.9088,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 3,
+        "auditor.readonly": 5,
+        "backup.service": 0,
+        "cicd-pipeline": 2,
+        "dev.martin": 1
+      },
+      "faux_positifs_total": 11,
+      "faux_positifs_par_identite_par_jour": 0.55,
+      "delai_detection_median_minutes": 0.0,
+      "delai_detection_median_evenements": 0.0,
+      "delai_detection_moyen_minutes": 0.75
+    },
+    "hybride_ancienne_fusion": {
+      "seuil": 47.5,
+      "precision_evenement": 0.9058,
+      "recall_evenement": 0.6049,
+      "f1_evenement": 0.7254,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 3,
+        "auditor.readonly": 2,
+        "backup.service": 0,
+        "cicd-pipeline": 3,
+        "dev.martin": 2
+      },
+      "faux_positifs_total": 10,
+      "faux_positifs_par_identite_par_jour": 0.5,
+      "delai_detection_median_minutes": 0.51,
+      "delai_detection_median_evenements": 0.5,
+      "delai_detection_moyen_minutes": 1.71
+    }
+  },
+  "approches": {
+    "regles_seules": {
+      "seuil": 37.5,
+      "precision_evenement": 0.988,
+      "recall_evenement": 0.4388,
+      "f1_evenement": 0.6077,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 0,
+        "auditor.readonly": 2,
+        "backup.service": 0,
+        "cicd-pipeline": 0,
+        "dev.martin": 0
+      },
+      "faux_positifs_total": 2,
+      "faux_positifs_par_identite_par_jour": 0.08,
+      "delai_detection_median_minutes": 2.91,
+      "delai_detection_median_evenements": 1.0,
+      "delai_detection_moyen_minutes": 2.92
+    },
+    "ia_seule": {
+      "seuil": 67.5,
+      "precision_evenement": 0.9366,
+      "recall_evenement": 0.8644,
+      "f1_evenement": 0.899,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 9,
+        "auditor.readonly": 6,
+        "backup.service": 0,
+        "cicd-pipeline": 2,
+        "dev.martin": 1
+      },
+      "faux_positifs_total": 18,
+      "faux_positifs_par_identite_par_jour": 0.72,
+      "delai_detection_median_minutes": 0.0,
+      "delai_detection_median_evenements": 0.0,
+      "delai_detection_moyen_minutes": 0.69
+    },
+    "hybride": {
+      "seuil": 87.5,
+      "precision_evenement": 0.9553,
+      "recall_evenement": 0.9096,
+      "f1_evenement": 0.9319,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 7,
+        "auditor.readonly": 5,
+        "backup.service": 0,
+        "cicd-pipeline": 2,
+        "dev.martin": 0
+      },
+      "faux_positifs_total": 14,
+      "faux_positifs_par_identite_par_jour": 0.56,
+      "delai_detection_median_minutes": 0.0,
+      "delai_detection_median_evenements": 0.0,
+      "delai_detection_moyen_minutes": 0.66
+    },
+    "hybride_ancienne_fusion": {
+      "seuil": 47.5,
+      "precision_evenement": 0.9316,
+      "recall_evenement": 0.6516,
+      "f1_evenement": 0.7668,
+      "recall_par_scenario": {
+        "escalade_privileges": 1.0,
+        "persistance_backdoor": 1.0,
+        "reconnaissance_evasion": 1.0
+      },
+      "faux_positifs_par_identite": {
+        "admin.sophie": 4,
+        "auditor.readonly": 4,
+        "backup.service": 0,
+        "cicd-pipeline": 4,
+        "dev.martin": 1
+      },
+      "faux_positifs_total": 13,
+      "faux_positifs_par_identite_par_jour": 0.52,
+      "delai_detection_median_minutes": 0.0,
+      "delai_detection_median_evenements": 0.0,
+      "delai_detection_moyen_minutes": 1.47
+    }
+  },
+  "importance_features_random_forest": [
+    {
+      "feature": "new_ip",
+      "importance": 0.1827
+    },
+    {
+      "feature": "denied_ratio_15m",
+      "importance": 0.1003
+    },
+    {
+      "feature": "minutes_since_prev",
+      "importance": 0.0989
+    },
+    {
+      "feature": "error_count_15m",
+      "importance": 0.0921
+    },
+    {
+      "feature": "sensitive_count_15m",
+      "importance": 0.0825
+    },
+    {
+      "feature": "iam_write_count_15m",
+      "importance": 0.058
+    },
+    {
+      "feature": "recon_count_15m",
+      "importance": 0.0516
+    },
+    {
+      "feature": "is_iam",
+      "importance": 0.0415
+    },
+    {
+      "feature": "count_15m",
+      "importance": 0.0409
+    },
+    {
+      "feature": "read_count_15m",
+      "importance": 0.033
+    }
+  ]
+}
