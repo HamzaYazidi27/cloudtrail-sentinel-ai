@@ -51,7 +51,7 @@ curl localhost:8000/alerts
 
 ## Architecture
 
-![Cartographie du projet](docs/cartographie.png)
+![Cartographie du projet](docs/cartographie-projet.png)
 
 ## Données : personas et scénarios
 
