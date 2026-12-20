@@ -1,5 +1,8 @@
 # CloudTrail Sentinel AI
 
+![Cartographie du projet](docs/cartographie.png)
+
+
 Système de détection d'anomalies sur des journaux **AWS CloudTrail fictifs**,
 centré sur les activités **IAM**. Aucun compte AWS n'est nécessaire : le
 corpus est un laboratoire annoté, généré de façon reproductible au format
