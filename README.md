@@ -53,19 +53,6 @@ curl localhost:8000/alerts
 
 ![Cartographie du projet](docs/cartographie.png)
 
-| Module | Rôle |
-|---|---|
-| `src/cloudtrail_sentinel/models.py` | Schéma Pydantic des enregistrements CloudTrail, validation JSON |
-| `src/cloudtrail_sentinel/generator.py` | Corpus annoté reproductible : personas, scénarios, démo |
-| `src/cloudtrail_sentinel/features.py` | Profil d'habitudes + agrégation identité × fenêtre glissante 15 min |
-| `src/cloudtrail_sentinel/rules.py` | Baseline : règles heuristiques explicables |
-| `src/cloudtrail_sentinel/ml.py` | Isolation Forest (normal uniquement) + Random Forest (labels) |
-| `src/cloudtrail_sentinel/fusion.py` | Stacking logistique appris sur validation, plancher critique, sévérités, indices |
-| `src/cloudtrail_sentinel/evaluation.py` | Seuils sur validation, recall par scénario, faux positifs, délai |
-| `src/cloudtrail_sentinel/pipeline.py` | Orchestration entraînement / scoring / alertes / chronologie |
-| `api/main.py` | API FastAPI : `/health`, `/ingest`, `/score`, `/alerts`, `/timeline` |
-| `dashboard/app.py` | Dashboard Streamlit : import démo, chronologie, alertes justifiées |
-
 ## Données : personas et scénarios
 
 **5 personas normaux** aux habitudes distinctes (horaires, IP, actions) :
