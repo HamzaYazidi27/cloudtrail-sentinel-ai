@@ -1,6 +1,5 @@
 # CloudTrail Sentinel AI
 
-![Cartographie du projet](docs/cartographie.png)
 
 
 Système de détection d'anomalies sur des journaux **AWS CloudTrail fictifs**,
@@ -52,24 +51,7 @@ curl localhost:8000/alerts
 
 ## Architecture
 
-```
-Corpus CloudTrail fictif annoté (5 personas, 3 scénarios)
-        │  JSON {"Records": [...]}
-        ▼
-Validation Pydantic ──► Normalisation ──► Agrégation identité × fenêtre 15 min
-                                              │
-                          ┌───────────────────┴───────────────────┐
-                          ▼                                       ▼
-                 Règles heuristiques                 Isolation Forest + Random Forest
-                 (risque connu, explicable)          (comportement inhabituel)
-                          └───────────────────┬───────────────────┘
-                                              ▼
-                              Fusion hybride apprise (stacking logistique)
-                              (plancher 85 si règle grave, cold start = règles)
-                                              ▼
-                        API FastAPI + Dashboard Streamlit
-                        chronologie · alertes · justification
-```
+![Cartographie du projet](docs/cartographie.png)
 
 | Module | Rôle |
 |---|---|
