@@ -1,4 +1,4 @@
-# Projet 13 — CloudTrail Sentinel
+# CloudTrail Sentinel AI
 
 Système de détection d'anomalies sur des journaux **AWS CloudTrail fictifs**,
 centré sur les activités **IAM**. Aucun compte AWS n'est nécessaire : le
